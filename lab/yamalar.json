@@ -1,11 +1,16 @@
 {
- "tarih": "2026-12-08T02:10:50.213Z",
+ "tarih": "2026-12-09T11:32:00.796Z",
  "son": {
-  "t": "2026-12-08T02:10:50.213Z",
+  "t": "2026-12-09T11:32:00.796Z",
   "dosya": "web/js/store.js",
   "sonuc": "beyin yanıt vermedi"
  },
  "gecmis": [
+  {
+   "t": "2026-12-09T11:32:00.796Z",
+   "dosya": "web/js/store.js",
+   "sonuc": "beyin yanıt vermedi"
+  },
   {
    "t": "2026-12-08T02:10:50.213Z",
    "dosya": "web/js/store.js",
@@ -148,11 +153,6 @@
   },
   {
    "t": "2026-11-10T07:30:03.357Z",
-   "dosya": "web/js/store.js",
-   "sonuc": "beyin yanıt vermedi"
-  },
-  {
-   "t": "2026-11-09T06:38:11.518Z",
    "dosya": "web/js/store.js",
    "sonuc": "beyin yanıt vermedi"
   }
