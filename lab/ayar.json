@@ -1,12 +1,12 @@
 {
- "tarih": "2026-12-12T09:44:03.352Z",
+ "tarih": "2026-12-13T04:35:35.234Z",
  "degisiklik": false,
  "sebep": "başarılı ölçüm yok — liste korundu",
  "olcumler": [
   {
    "id": "xingchen-agi/xing4.0-29b-a4b:free",
    "ok": false,
-   "ms": 31,
+   "ms": 23,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
@@ -18,25 +18,25 @@
   {
    "id": "minimax/minimax-m3.1-flash:free",
    "ok": false,
-   "ms": 51,
+   "ms": 22,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "nvidia/nemotron-3-super-120b-a12b:free",
    "ok": false,
-   "ms": 19,
+   "ms": 28,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "nex-agi/nex-n2.5-mini:free",
    "ok": false,
-   "ms": 19,
+   "ms": 24,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "nex-agi/nex-n2.5-pro:free",
    "ok": false,
-   "ms": 18,
+   "ms": 23,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
@@ -48,19 +48,19 @@
   {
    "id": "google/gemma-4-31b-it:free",
    "ok": false,
-   "ms": 17,
+   "ms": 25,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "meta/muse-ember-1.1:free",
    "ok": false,
-   "ms": 24,
+   "ms": 26,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "scaledown/toolcall:free",
    "ok": false,
-   "ms": 22,
+   "ms": 26,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   }
  ],
