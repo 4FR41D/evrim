@@ -1,66 +1,66 @@
 {
- "tarih": "2026-12-18T05:32:00.060Z",
+ "tarih": "2026-12-19T05:21:25.351Z",
  "degisiklik": false,
  "sebep": "başarılı ölçüm yok — liste korundu",
  "olcumler": [
   {
    "id": "xingchen-agi/xing4.0-29b-a4b:free",
    "ok": false,
-   "ms": 55,
+   "ms": 12,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "ok": false,
-   "ms": 28,
+   "ms": 22,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "minimax/minimax-m3.1-flash:free",
    "ok": false,
-   "ms": 27,
+   "ms": 12,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "nvidia/nemotron-3-super-120b-a12b:free",
    "ok": false,
-   "ms": 29,
+   "ms": 18,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "nex-agi/nex-n2.5-mini:free",
    "ok": false,
-   "ms": 27,
+   "ms": 12,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "nex-agi/nex-n2.5-pro:free",
    "ok": false,
-   "ms": 31,
+   "ms": 14,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
    "ok": false,
-   "ms": 23,
+   "ms": 14,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "google/gemma-4-31b-it:free",
    "ok": false,
-   "ms": 25,
+   "ms": 14,
+   "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "ok": false,
+   "ms": 24,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   },
   {
    "id": "~z-ai/glm-latest:free",
    "ok": false,
    "ms": 23,
-   "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
-  },
-  {
-   "id": "z-ai/glm-5.3:free",
-   "ok": false,
-   "ms": 30,
    "hata": "HTTP 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
   }
  ],
