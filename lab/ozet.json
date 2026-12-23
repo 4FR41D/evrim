@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-22T23:13:40.778Z",
+ "tarih": "2026-12-23T06:11:08.498Z",
  "ortPuan": 0,
  "frontierOrt": null,
- "calismaSayisi": 288,
+ "calismaSayisi": 289,
  "ekSoruToplam": 14,
  "trend": "0 → 0 → 0 → 0 → 0 → 0 → 0 → 0",
  "frontierTrend": "",
@@ -82,9 +82,18 @@
  "beyin": "openai/gpt-oss-120b",
  "frontierBeyin": "nvidia/nemotron-3-super-120b-a12b:free",
  "sonAyar": {
-  "atlandi": "bugün zaten yapıldı"
+  "degisiklik": false,
+  "sebep": "başarılı ölçüm yok"
  },
  "sonOneriYama": {
-  "atlandi": "bugün zaten denendi"
+  "uygulanmadi": true,
+  "denenen": [
+   {
+    "dosya": "web/js/store.js",
+    "sonuc": {
+     "basarisiz": "cevap alınamadı"
+    }
+   }
+  ]
  }
 }
